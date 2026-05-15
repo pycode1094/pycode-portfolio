@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(rm -f dev.log)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o response.html -w \"HTTP_STATUS=%{http_code}\\\\n\" http://localhost:3000/)"
+    ]
+  }
+}
